@@ -27,7 +27,7 @@
 .b2{animation-duration:.7s}
 .scene{opacity:0;animation:chapter 28s linear infinite}
 .last{opacity:1}
-@keyframes chapter{0%{opacity:0}1.4%,14.4%{opacity:1}15.7%,100%{opacity:0}}
+@keyframes chapter{0%{opacity:0}1.4%,15.8%{opacity:1}17%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <clipPath id="card"><rect width="640" height="490" rx="14"/></clipPath>
 <g clip-path="url(#card)">
