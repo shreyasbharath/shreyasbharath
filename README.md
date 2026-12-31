@@ -1,36 +1,58 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="800" alt="Shreyas Balakrishna, Melbourne. I built teams that ship faster. Now I ship faster too. A radio wave turns into a digital signal, from firmware in 2007 to agents now.">
+</picture>
+
 # Hi, I'm Shreyas
 
-I'm a Senior Engineering Manager at PlayHQ in Melbourne, and I still write code alongside the engineers I manage. PlayHQ makes software for community sport: registration, competition management and participant engagement. I started out in 2007 writing firmware for handheld radios, and lately I've led about 30 engineers through the shift to working with AI.
+I built teams that ship faster. Now I ship faster too.
+
+I'm a Senior Engineering Manager at PlayHQ in Melbourne, where we make software for community sport, and I still write code alongside the engineers I manage. I started out in 2007 writing firmware for handheld radios. When we started working with AI, I showed the team my failures first.
 
 ### [Visit my website: shreyas-balakrishna.vercel.app](https://shreyas-balakrishna.vercel.app)
 
-You can [ask it about my work](https://shreyas-balakrishna.vercel.app/chat) or go straight to [my resume](https://shreyas-balakrishna.vercel.app/resume). I designed and built the chatbot, and the hard part was getting it to admit what it doesn't know. [How it's built](https://shreyas-balakrishna.vercel.app/how-it-works) covers the retrieval, the evals and the checks that run on every push.
+You can [ask it anything about my work](https://shreyas-balakrishna.vercel.app/chat), read [my resume](https://shreyas-balakrishna.vercel.app/resume) or see [how it's built](https://shreyas-balakrishna.vercel.app/how-it-works). A chat box on a resume is easy. Making it admit what it doesn't know took more work.
 
-## From firmware to agents
+## Seven chapters, firmware to agents
 
-| Years | Where | What I worked on |
-| --- | --- | --- |
-| 2025 to now | PlayHQ | I lead 15 engineers across 3 squads. We went from weekly releases to 10–20 deploys a day. |
-| 2022–25 | Culture Amp | Engineering Manager of a 12-person squad rebuilding the Perform product. The first phase was live in six months. |
-| 2019–22 | Halter | Smart collars for cows. I was one of the first 12 or so engineers, joined as a lead and became an engineering manager as we grew from zero to 100+ farms. |
-| 2017–19 | Fisher & Paykel Healthcare | Principal Engineer on the medical device platform, including safe over-the-air updates. |
-| 2013–17 | EROAD | GPS units for commercial fleets. I worked on harsh-braking and cornering detection, and an embedded database that survives power loss. Finished as Firmware Architect. |
-| 2010–13 | Fisher & Paykel Healthcare | Firmware for sleep apnoea devices. |
-| 2007–10 | Tait Communications | Firmware for handheld radios. |
+<img src="assets/career.svg" width="640" alt="Seven animated scenes played in order: handheld radios at Tait, a sleep apnoea device at Fisher &amp; Paykel Healthcare, a GPS-tracked truck at EROAD, over-the-air updates at Fisher &amp; Paykel Healthcare, cows in smart collars at Halter, a team rebuilding Perform at Culture Amp, and kids playing community sport at PlayHQ.">
 
-Halter was the best job of my career to date. It's where I found out I care as much about systems of people as systems of code.
+| Years | Where | What I worked on | What it taught me |
+| --- | --- | --- | --- |
+| 2025–now | PlayHQ | I lead 15 engineers across 3 squads, and led about 30 through the shift to working with AI. | The hardest part wasn't the technical debt. It was the cultural debt. |
+| 2022–25 | Culture Amp | Engineering Manager of a 12-person squad. We rebuilt the Perform product and had the first phase live in six months. | A mid who is curious and coachable will outperform a senior who stopped learning. |
+| 2019–22 | Halter | Smart collars for cows. I was one of the first 12 or so engineers, and went from lead engineer to engineering manager as we grew from 0 to 100+ farms. | I care as much about systems of people as systems of code. |
+| 2017–19 | Fisher & Paykel Healthcare | Principal Engineer. Safe over-the-air updates and the platform under the medical devices. | Build to make the next engineer's job faster, not only to ship the current feature. |
+| 2013–17 | EROAD | GPS units for commercial fleets: harsh-braking and cornering detection, and an embedded database that survives power loss. Finished as Firmware Architect. | Lab testing got you so far. The edge cases only showed up in the field. |
+| 2010–13 | Fisher & Paykel Healthcare | Firmware for sleep apnoea devices. | I wanted more building and less document writing. |
+| 2007–10 | Tait Communications | Firmware for handheld radios, digital and analogue. | Curiosity about how software meets physical reality shaped everything after. |
 
-## How I think about engineering
+Halter was the best job of my career to date. I joined to build smart collars for cows, ended up leading the team, and learnt more in those three years than anywhere else.
 
-**Rules belong in checks.** Every convention I've written and not wired to a check has decayed, so I stopped writing conventions and started shipping checks. If one fires on correct code I delete it, because the first false positive is when people learn there's a bypass flag.
+## What changed at PlayHQ
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg">
+  <img src="assets/week-light.svg" width="800" alt="One working week at PlayHQ drawn as dots. Deploys went from 1 a week to 10 to 20 a day. Pull requests per engineer went from 1 a day to 4 to 5 a day.">
+</picture>
+
+We went from weekly releases to 10–20 deploys a day, and from 1 PR per engineer a day to 4–5. A bug fix that took a full day now takes under an hour. PR volume measures activity, not code quality. Test coverage of our critical journeys went from near zero to about 90%.
+
+## What worked for teams still works
+
+**The 1:1 is theirs.** The report brings the agenda, not me. By the time a problem surfaces in a team meeting, it's usually been live in the 1:1 for a while.
+
+**Rules run as checks.** Every convention I've written and not wired to a check has decayed, so I stopped writing conventions and started shipping checks. One that fires on correct code gets deleted, because the first false positive is when people learn there's a bypass flag.
 
 **Tests have to tell the truth.** You can ignore a flaky test, but one that lies to you is dangerous. I moved 130+ integration tests onto a database each before adding a single new one. Coverage didn't move that month, but a red test meant something again.
 
-**Working with agents is a higher bar.** The spec has to be exact and the checks have to catch what nobody typed. Agent output goes through the same review gate as my own code, because the alternative is trusting a diff I didn't read.
+**Small batches, a human reviews.** Agents work overnight and engineers come in to review PRs in the morning. Agent output goes through the same review gate my own code does, because the alternative is trusting a diff I didn't read.
 
-**Moving a team to AI is a people change.** It changed how engineers saw their own job, so I went first and shared my failures before asking anyone else to.
+## Where I was wrong
 
-I've changed my mind along the way too. I used to have small teams swarm on one or two initiatives. Now that one engineer with agents can carry an initiative, I default to one each, two at most, with weekly demos to keep everyone in sync.
+I used to make small teams swarm on one or two initiatives at a time. Agents changed my mind, because one engineer working with them can now carry an initiative. I default to one engineer each, two at most, and weekly demos keep everyone in sync.
+
+I also take on too much. Someone on my team at Halter told me so at a live 360 feedback dinner and I'd missed it completely, so now I ask for that feedback early and often.
 
 ## Public code
 
@@ -49,4 +71,4 @@ My toolkit now is TypeScript, Go, Python and C++, with Neo4j, MongoDB, DynamoDB 
 
 I'm a proud father and a cricket fanatic. Mistype a page on my website and a ball knocks the middle stump out of the ground.
 
-My bookshelf is mostly code and people. *Working Effectively with Legacy Code* and *Thanks for the Feedback* are two of the books that changed how I work, and the full shelf is in [my library](https://shreyas-balakrishna.vercel.app/library).
+*Working Effectively with Legacy Code* and *Thanks for the Feedback* are two of the books that changed how I work. The full shelf is in [my library](https://shreyas-balakrishna.vercel.app/library), and my [notes on *99 Bottles of OOP*](https://shreyasbharath.github.io/jekyll/99-bottles-of-oop/) are still up from 2019.
