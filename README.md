@@ -19,13 +19,13 @@ You can [ask it anything about my work](https://shreyas-balakrishna.vercel.app/c
 
 | Years | Where | What I worked on | What it taught me |
 | --- | --- | --- | --- |
-| 2025–now | PlayHQ | I lead 15 engineers across 3 squads, and led about 30 through the shift to working with AI. | The hardest part wasn't the technical debt. It was the cultural debt. |
-| 2022–25 | Culture Amp | Engineering Manager of a 12-person squad. We rebuilt the Perform product and had the first phase live in six months. | A mid who is curious and coachable will outperform a senior who stopped learning. |
-| 2019–22 | Halter | Smart collars for cows. I was one of the first 12 or so engineers, and went from lead engineer to engineering manager as we grew from 0 to 100+ farms. | I care as much about systems of people as systems of code. |
-| 2017–19 | Fisher & Paykel Healthcare | Principal Engineer. Safe over-the-air updates and the platform under the medical devices. | Build to make the next engineer's job faster, not only to ship the current feature. |
-| 2013–17 | EROAD | GPS units for commercial fleets: harsh-braking and cornering detection, and an embedded database that survives power loss. Finished as Firmware Architect. | Lab testing got you so far. The edge cases only showed up in the field. |
-| 2010–13 | Fisher & Paykel Healthcare | Firmware for sleep apnoea devices. | I wanted more building and less document writing. |
-| 2007–10 | Tait Communications | Firmware for handheld radios, digital and analogue. | Curiosity about how software meets physical reality shaped everything after. |
+| 2025&#8288;–&#8288;now | PlayHQ | I lead 15 engineers across 3 squads, and led about 30 through the shift to working with AI. | The hardest part wasn't the technical debt. It was the cultural debt. |
+| 2022&#8288;–&#8288;25 | Culture Amp | Engineering Manager of a 12-person squad. We rebuilt the Perform product and had the first phase live in six months. | A mid who is curious and coachable will outperform a senior who stopped learning. |
+| 2019&#8288;–&#8288;22 | Halter | Smart collars for cows. I was one of the first 12 or so engineers, and went from lead engineer to engineering manager as we grew from 0 to 100+ farms. | I care as much about systems of people as systems of code. |
+| 2017&#8288;–&#8288;19 | Fisher & Paykel Healthcare | Principal Engineer. Safe over-the-air updates and the platform under the medical devices. | Build to make the next engineer's job faster, not only to ship the current feature. |
+| 2013&#8288;–&#8288;17 | EROAD | GPS units for commercial fleets: harsh-braking and cornering detection, and an embedded database that survives power loss. Finished as Firmware Architect. | Lab testing got you so far. The edge cases only showed up in the field. |
+| 2010&#8288;–&#8288;13 | Fisher & Paykel Healthcare | Firmware for sleep apnoea devices. | I wanted more building and less document writing. |
+| 2007&#8288;–&#8288;10 | Tait Communications | Firmware for handheld radios, digital and analogue. | Curiosity about how software meets physical reality shaped everything after. |
 
 Halter was the best job of my career to date. I joined to build smart collars for cows, ended up leading the team, and learnt more in those three years than anywhere else.
 
